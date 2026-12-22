@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.muhammedyoksul251_ship_it.twa",
+        "sha256_cert_fingerprints": ["88:BF:DB:BF:39:3C:8F:4F:C9:EF:EA:8A:EF:D1:D6:0B:1F:E5:E0:7E:59:5B:64:27:81:C0:DD:53:14:7E:4B:2A"]
+      }
+    }]
